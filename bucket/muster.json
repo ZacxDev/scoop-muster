@@ -1,16 +1,16 @@
 {
-  "version": "0.350.0",
+  "version": "0.351.0",
   "description": "Command-line client for a muster server (`muster host` needs tmux and is not available on Windows)",
   "homepage": "https://github.com/ZacxDev/muster",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/ZacxDev/muster/releases/download/v0.350.0/muster_windows_amd64.zip",
-      "hash": "ed6c25e6b1c5e2ad3e9537a62d3b18ad81b38c08467eaeaec68d4df2545f8a4c"
+      "url": "https://github.com/ZacxDev/muster/releases/download/v0.351.0/muster_windows_amd64.zip",
+      "hash": "8f12d043c5121e372b4d7f0e316bad59947a7c0719f7fd33537c6aa27dca18b9"
     },
     "arm64": {
-      "url": "https://github.com/ZacxDev/muster/releases/download/v0.350.0/muster_windows_arm64.zip",
-      "hash": "9cde360a019bc7ff1bbd3b0e0971f745e6d39b5cb535e36491ae1f839996e133"
+      "url": "https://github.com/ZacxDev/muster/releases/download/v0.351.0/muster_windows_arm64.zip",
+      "hash": "873bb9d5ba31b4a3e4fe3a3e4f79cb2f2e5ef7ac86ef674b03ddbda297db297e"
     }
   },
   "bin": "muster.exe",
